@@ -2,7 +2,7 @@
 For local and development use, default url is 
 ### **`http://localhost:3000`**
 
-# ERROS
+# ERRORS
 There are multiple errors that might happen, and this section is intended to capture all those error, the cause, and possibly some ways to resolve the issue.
 ### 500: Internal Server Error
 * The server encountered an unexpected condition which prevented it from fulfilling the request.
