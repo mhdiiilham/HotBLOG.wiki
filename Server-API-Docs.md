@@ -143,3 +143,10 @@ Status: 202
 * Content: **Required**
 * tags: **Optional**
 * featured_image: **Required**
+
+### **DELETE ARTICLES**
+
+> DELETE /articles
+
+**params**
+* articleId: _**Required**_
